@@ -1,0 +1,57 @@
+{
+  "projectType": "frontend",
+  "projectName": "Prueba FullStack",
+  "projectDescription": "A React application for viewing and applying to job positions with GitHub repository submissions",
+  "theme": "almond",
+  "primaryColor": "#f1d262",
+  "lightColor": "#7c6c34",
+  "darkColor": "#19160b",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Components",
+        "pages": [
+          "components/positions-list",
+          "components/app"
+        ]
+      },
+      {
+        "group": "API Services",
+        "pages": [
+          "services/api-client",
+          "services/candidate-data",
+          "services/positions"
+        ]
+      },
+      {
+        "group": "Development",
+        "pages": [
+          "development/setup",
+          "development/configuration",
+          "development/building"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Job positions listing and browsing",
+    "Candidate application submission",
+    "GitHub repository URL integration",
+    "API-driven candidate data management",
+    "Real-time application state handling"
+  ],
+  "publicApiSurface": [
+    "getPosiciones() - Fetch available job positions",
+    "getDatos(email: string) - Get candidate data by email",
+    "applyToJob(body: ApplyBody) - Submit job application",
+    "PositionsList component - Display and manage job applications",
+    "App component - Main application container"
+  ]
+}
